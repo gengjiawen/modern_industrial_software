@@ -34,8 +34,8 @@ importers:
         specifier: ^0.6.4
         version: 0.6.4
       '@tanstack/charts-scales':
-        specifier: ^0.6.4
-        version: 0.6.4
+        specifier: ^1.5.0
+        version: 1.5.0
       '@tanstack/react-charts':
         specifier: ^0.6.4
         version: 0.6.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -1941,8 +1941,8 @@ packages:
     peerDependencies:
       vite: ^5.2.0 || ^6 || ^7 || ^8
 
-  '@tanstack/charts-scales@0.6.4':
-    resolution: {integrity: sha512-n98RyrMMf+xMeOnEV4H4cs6X2IbNzyWDEHOJYFaw8+BYt6QNL77CRXzlgTxCvvgnkrbtq5fjKXxRSx5Z+Pmelg==}
+  '@tanstack/charts-scales@1.5.0':
+    resolution: {integrity: sha512-u+LYpDQjfm5vB3gJIELujGv1PyEMFsG8dOqZdgC9bMnSF/gbsNn9prIw83T9aE/cQ0hhmrHoXBLIlEr3ziyViQ==}
 
   '@tanstack/charts@0.6.4':
     resolution: {integrity: sha512-x3kZPcRmZh3GNWvYGf+vb+kK2GFeWv/UBCNdptnq5sc9Au2skjnqLf8rs3Idh1q8VPWjnZI7jgaw0lLLRYt0gw==}
@@ -5988,7 +5988,7 @@ snapshots:
       tailwindcss: 4.3.5
       vite: 8.4.0(@types/node@26.6.11)(esbuild@0.27.7)(jiti@2.7.0)(sugarss@5.0.1(postcss@8.5.34))(tsx@4.21.0)
 
-  '@tanstack/charts-scales@0.6.4': {}
+  '@tanstack/charts-scales@1.5.0': {}
 
   '@tanstack/charts@0.6.4':
     dependencies:
