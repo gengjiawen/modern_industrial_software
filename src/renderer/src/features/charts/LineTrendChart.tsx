@@ -7,9 +7,9 @@ import { lineY } from '@tanstack/charts/line'
 import { defineChart } from '@tanstack/charts/scene'
 import { tooltip } from '@tanstack/charts/tooltip'
 import { portal } from '@tanstack/charts/tooltip/portal'
-import { scaleLinear } from '@tanstack/charts-scales/linear'
-import { scalePoint } from '@tanstack/charts-scales/point'
-import { Chart } from '@tanstack/react-charts'
+import { scaleLinear } from '@tanstack/charts/scales/linear'
+import { scalePoint } from '@tanstack/charts/scales/point'
+import { Chart } from '@tanstack/charts/react'
 import { curveMonotoneX } from 'd3-shape'
 
 type ChartDatum = Record<string, number | string>
@@ -87,25 +87,27 @@ export function LineTrendChart({ ariaLabel, data, labelKey, series }: LineTrendC
           curve: monotone
         })
       ],
-      x: {
-        scale: scalePoint,
-        axis: {
-          line: false,
-          ticks: { values: toAxisTicks(labels), size: 0, padding: 10 }
+      scales: {
+        x: {
+          scale: scalePoint,
+          axis: {
+            line: false,
+            ticks: { values: toAxisTicks(labels), size: 0, padding: 10 }
+          }
+        },
+        y: {
+          scale: scaleLinear,
+          nice: true,
+          grid: true,
+          axis: { line: false, ticks: { size: 0, padding: 10 } }
         }
-      },
-      y: {
-        scale: scaleLinear,
-        nice: true,
-        grid: true,
-        axis: { line: false, ticks: { size: 0, padding: 10 } }
       },
       color: {
         domain: series.map((item) => item.label),
         range: series.map((item) => item.color),
         legend: colorLegend()
       },
-      animate: true,
+      svgAnimation: true,
       focus: 'group-x',
       tooltip: {
         use: tooltip,
