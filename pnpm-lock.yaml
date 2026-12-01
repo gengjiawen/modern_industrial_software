@@ -31,12 +31,6 @@ importers:
         specifier: ^4.3.5
         version: 4.3.5(vite@8.4.0(@types/node@26.6.11)(esbuild@0.27.7)(jiti@2.7.0)(sugarss@5.0.1(postcss@8.5.34))(tsx@4.21.0))
       '@tanstack/charts':
-        specifier: ^0.6.4
-        version: 0.6.4
-      '@tanstack/charts-scales':
-        specifier: ^0.6.4
-        version: 0.6.4
-      '@tanstack/react-charts':
         specifier: ^1.5.0
         version: 1.5.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tanstack/react-router':
@@ -1941,12 +1935,6 @@ packages:
     peerDependencies:
       vite: ^5.2.0 || ^6 || ^7 || ^8
 
-  '@tanstack/charts-scales@0.6.4':
-    resolution: {integrity: sha512-n98RyrMMf+xMeOnEV4H4cs6X2IbNzyWDEHOJYFaw8+BYt6QNL77CRXzlgTxCvvgnkrbtq5fjKXxRSx5Z+Pmelg==}
-
-  '@tanstack/charts@0.6.4':
-    resolution: {integrity: sha512-x3kZPcRmZh3GNWvYGf+vb+kK2GFeWv/UBCNdptnq5sc9Au2skjnqLf8rs3Idh1q8VPWjnZI7jgaw0lLLRYt0gw==}
-
   '@tanstack/charts@1.5.0':
     resolution: {integrity: sha512-V6zu8kuTE4lYjZ7MCdSzfI5cwdtj+FKQ4Pr5NwdK+OZ5D4fjegSE7CdVOmk960U8zmgYFabow4hi1wwfqJzUBQ==}
     peerDependencies:
@@ -1994,12 +1982,6 @@ packages:
   '@tanstack/history@1.162.5':
     resolution: {integrity: sha512-w1+YvwmTkwt5n8yUqEH3IWZ9DsmorCZW/EQ3KYHnqEgIkOZpH54NvW6/Epq3Dzb8H0ifIeYX8PExvrNLIH5FIA==}
     engines: {node: '>=20.19'}
-
-  '@tanstack/react-charts@1.5.0':
-    resolution: {integrity: sha512-Pn8sI0hH1MUNJEzN+Pp7HX2NOYPkAFn0aQ8gfZgsYxU7ItzxpeVeIbhTgHiYerpGl6tVaU66Eqe3EcmiE0U47A==}
-    peerDependencies:
-      react: ^18.0.0 || ^19.0.0
-      react-dom: ^18.0.0 || ^19.0.0
 
   '@tanstack/react-router@1.170.46':
     resolution: {integrity: sha512-ez1iNIhsPjGlaDHg3BXWs67EWVIYzB2tbopEHYDESdkO7owgkGb5de52+5Kv2v1fxdkggcNzo35bdk4arTVGQw==}
@@ -2646,10 +2628,6 @@ packages:
 
   d3-path@1.0.9:
     resolution: {integrity: sha512-VLaYcn81dtHVTjEHd8B+pbe9yHWpXKZUC87PzoFmsFrJqgFwDe/qxfp5MlfsfM1V5E/iVt0MmEbWQ7FVIXh/bg==}
-
-  d3-path@3.1.0:
-    resolution: {integrity: sha512-p3KP5HCf/bvjBSSKuXid6Zqijx7wIfNW+J/maPs+iwR35at5JCbLUT0LzF1cnjbCHWhqzQTIN2Jpe8pRebIEFQ==}
-    engines: {node: '>=12'}
 
   d3-path@3.1.1:
     resolution: {integrity: sha512-jsbgV8zIT38ReB9O7X7gcLndTQRONSqNNd+oGIaTBdUug4r5jFmp0N6RY9R5GWbdUDucn0qoTGyfjapT4tDhcg==}
@@ -6149,16 +6127,6 @@ snapshots:
       tailwindcss: 4.3.5
       vite: 8.4.0(@types/node@26.6.11)(esbuild@0.27.7)(jiti@2.7.0)(sugarss@5.0.1(postcss@8.5.34))(tsx@4.21.0)
 
-  '@tanstack/charts-scales@0.6.4': {}
-
-  '@tanstack/charts@0.6.4':
-    dependencies:
-      '@types/d3-geo': 3.1.1
-      '@types/d3-shape': 3.2.0
-      d3-array: 3.2.4
-      d3-geo: 3.1.1
-      d3-shape: 3.2.0
-
   '@tanstack/charts@1.5.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@types/d3-force': 3.0.10
@@ -6185,24 +6153,6 @@ snapshots:
       react-dom: 19.3.1(react@19.3.1)
 
   '@tanstack/history@1.162.5': {}
-
-  '@tanstack/react-charts@1.5.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
-    dependencies:
-      '@tanstack/charts': 1.5.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      react: 19.3.1
-      react-dom: 19.3.1(react@19.3.1)
-    transitivePeerDependencies:
-      - '@angular/core'
-      - '@angular/platform-browser'
-      - alpinejs
-      - lit
-      - octane
-      - preact
-      - react-native
-      - react-native-svg
-      - solid-js
-      - svelte
-      - vue
 
   '@tanstack/react-router@1.170.46(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
@@ -6817,8 +6767,6 @@ snapshots:
 
   d3-path@1.0.9: {}
 
-  d3-path@3.1.0: {}
-
   d3-path@3.1.1: {}
 
   d3-quadtree@3.0.2: {}
@@ -6844,7 +6792,7 @@ snapshots:
 
   d3-shape@3.2.0:
     dependencies:
-      d3-path: 3.1.0
+      d3-path: 3.1.1
 
   d3-shape@3.2.1:
     dependencies:
